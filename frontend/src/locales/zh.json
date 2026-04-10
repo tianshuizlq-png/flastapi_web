@@ -1,0 +1,101 @@
+{
+  "common": {
+    "login": "登录",
+    "logout": "退出",
+    "register": "注册",
+    "username": "用户名",
+    "password": "密码",
+    "email": "邮箱",
+    "submit": "提交",
+    "cancel": "取消",
+    "confirm": "确认",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "back": "返回",
+    "next": "下一步",
+    "search": "搜索",
+    "filter": "筛选"
+  },
+  "nav": {
+    "home": "首页",
+    "dashboard": "仪表板",
+    "profile": "个人资料",
+    "settings": "设置",
+    "users": "用户管理",
+    "items": "项目管理"
+  },
+  "auth": {
+    "sign_in": "登录",
+    "sign_up": "注册",
+    "forgot_password": "忘记密码？",
+    "reset_password": "重置密码",
+    "no_account": "还没有账号？",
+    "have_account": "已有账号？",
+    "register_here": "立即注册",
+    "login_here": "立即登录",
+    "welcome_back": "欢迎回来",
+    "create_account": "创建新账号"
+  },
+  "pages": {
+    "home": {
+      "title": "欢迎使用 Full Stack FastAPI Template",
+      "subtitle": "全栈开发模板",
+      "description": "这是一个现代化的全栈应用模板"
+    },
+    "dashboard": {
+      "title": "仪表板",
+      "welcome": "欢迎回来，{{name}}！",
+      "stats": {
+        "users": "用户总数",
+        "items": "项目总数",
+        "active": "活跃用户",
+        "revenue": "总收入"
+      }
+    },
+    "items": {
+      "title": "项目管理",
+      "description": "创建和管理您的项目",
+      "no_items": "您还没有任何项目",
+      "add_first": "添加第一个项目开始"
+    },
+    "admin": {
+      "title": "用户管理",
+      "description": "管理用户账户和权限"
+    },
+    "profile": {
+      "title": "个人资料",
+      "info": "基本信息",
+      "avatar": "头像",
+      "change_password": "修改密码"
+    }
+  },
+  "appearance": {
+    "title": "外观",
+    "toggle": "切换主题",
+    "light": "浅色",
+    "dark": "深色",
+    "system": "系统"
+  },
+  "errors": {
+    "required": "此字段为必填项",
+    "invalid_email": "请输入有效的邮箱地址",
+    "password_mismatch": "两次输入的密码不一致",
+    "min_length": "至少需要 {{min}} 个字符",
+    "max_length": "最多 {{max}} 个字符",
+    "network_error": "网络错误，请稍后重试",
+    "unauthorized": "未授权，请先登录",
+    "forbidden": "无权限访问"
+  },
+  "messages": {
+    "login_success": "登录成功！",
+    "logout_success": "已退出登录",
+    "register_success": "注册成功！",
+    "update_success": "更新成功！",
+    "delete_success": "删除成功！",
+    "delete_confirm": "确定要删除吗？此操作不可撤销。"
+  }
+}

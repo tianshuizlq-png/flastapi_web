@@ -1,0 +1,57 @@
+{
+  "common": {
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "username": "Username",
+    "password": "Password",
+    "email": "Email",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search",
+    "filter": "Filter",
+    "dashboard": "Dashboard"
+  },
+  "auth": {
+    "sign_in": "Sign In",
+    "sign_up": "Sign Up",
+    "forgot_password": "Forgot password?",
+    "reset_password": "Reset Password",
+    "no_account": "Don't have an account?",
+    "have_account": "Already have an account?",
+    "register_here": "Register here",
+    "login_here": "Login here",
+    "welcome_back": "Welcome back",
+    "create_account": "Create new account"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalid_email": "Please enter a valid email address",
+    "password_mismatch": "Passwords do not match",
+    "min_length": "At least {{min}} characters required",
+    "max_length": "Maximum {{max}} characters allowed",
+    "network_error": "Network error, please try again later",
+    "unauthorized": "Unauthorized, please login first",
+    "forbidden": "Access forbidden",
+    "invalid_credentials": "Invalid credentials",
+    "email_already_exists": "Email already exists",
+    "user_not_found": "User not found"
+  },
+  "messages": {
+    "login_success": "Login successful!",
+    "logout_success": "Logged out successfully",
+    "register_success": "Registration successful!",
+    "update_success": "Update successful!",
+    "delete_success": "Delete successful!",
+    "delete_confirm": "Are you sure you want to delete? This action cannot be undone."
+  }
+}

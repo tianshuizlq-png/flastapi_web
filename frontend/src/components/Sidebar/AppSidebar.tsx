@@ -1,4 +1,5 @@
 import { Briefcase, Home, Users } from "lucide-react"
+import { useTranslation } from "react-i18next"
 
 import { SidebarAppearance } from "@/components/Common/Appearance"
 import { Logo } from "@/components/Common/Logo"
@@ -19,10 +20,18 @@ const baseItems: Item[] = [
 
 export function AppSidebar() {
   const { user: currentUser } = useAuth()
+  const { t } = useTranslation()
 
   const items = currentUser?.is_superuser
-    ? [...baseItems, { icon: Users, title: "Admin", path: "/admin" }]
-    : baseItems
+    ? [
+        { icon: Home, title: t('nav.dashboard'), path: "/" },
+        { icon: Briefcase, title: t('nav.items'), path: "/items" },
+        { icon: Users, title: t('nav.users'), path: "/admin" }
+      ]
+    : [
+        { icon: Home, title: t('nav.dashboard'), path: "/" },
+        { icon: Briefcase, title: t('nav.items'), path: "/items" }
+      ]
 
   return (
     <Sidebar collapsible="icon">

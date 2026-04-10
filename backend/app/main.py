@@ -4,6 +4,7 @@ from fastapi.routing import APIRoute
 from starlette.middleware.cors import CORSMiddleware
 
 from app.api.main import api_router
+from app.api.middleware import LanguageMiddleware
 from app.core.config import settings
 
 
@@ -23,11 +24,14 @@ app = FastAPI(
 # Set all CORS enabled origins
 if settings.all_cors_origins:
     app.add_middleware(
-        CORSMiddleware,
+        CORSMiddleware,  # ty:ignore[invalid-argument-type]
         allow_origins=settings.all_cors_origins,
         allow_credentials=True,
         allow_methods=["*"],
         allow_headers=["*"],
     )
+
+# Add language middleware
+app.add_middleware(LanguageMiddleware)  # ty:ignore[invalid-argument-type]
 
 app.include_router(api_router, prefix=settings.API_V1_STR)
